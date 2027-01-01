@@ -3,7 +3,7 @@
 The people in a role, and the history of who joined and left it.
 
 Revision ID: 0009_role_members
-Revises: 0006_locations_and_assets
+Revises: 0007_record_numbers
 Create Date: 2027-01-01 00:00:00.000000
 
 """
@@ -14,7 +14,7 @@ import sqlalchemy as sa
 
 # revision identifiers, used by Alembic.
 revision: str = '0009_role_members'
-down_revision: Union[str, None] = '0006_locations_and_assets'
+down_revision: Union[str, None] = '0007_record_numbers'
 branch_labels: Union[str, Sequence[str], None] = None
 depends_on: Union[str, Sequence[str], None] = None
 
